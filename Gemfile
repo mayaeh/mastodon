@@ -163,7 +163,7 @@ group :test do
   gem 'webmock', '~> 3.18'
 
   # Websocket driver for testing integration between rails/sidekiq and streaming
-  gem 'websocket-driver', '~> 0.8', require: false
+  gem 'websocket-driver', '~> 0.9', require: false
 end
 
 group :development do
